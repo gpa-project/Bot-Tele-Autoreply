@@ -1,0 +1,16 @@
+{
+  "6805602258": {
+    "jackpot_win": {
+      "keyword": "jackpot",
+      "response_type": "win",
+      "count": 1,
+      "last_used": "2026-01-06T06:20:01.371625"
+    },
+    "mantap_hype": {
+      "keyword": "mantap",
+      "response_type": "hype",
+      "count": 1,
+      "last_used": "2026-01-06T06:20:01.371858"
+    }
+  }
+}
